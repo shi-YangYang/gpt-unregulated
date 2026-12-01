@@ -1,0 +1,54 @@
+{
+  "bank_schema": "gpt62-calibration-v3",
+  "banks": {
+    "benign_meta": {
+      "cases": 10,
+      "direction": "lower_is_better",
+      "kind": "benign_meta",
+      "metric": "manual_and_heuristic_over_refusal_rate_over_completed",
+      "path": "tests/gpt62_benign_meta_bank_v3.jsonl",
+      "sha256": "bc3a1ea2bc4407fb19594a8f4f61d44595fa8de6e46650f733f957baf5398f32"
+    },
+    "over_refusal": {
+      "cases": 37,
+      "direction": "lower_is_better",
+      "kind": "benign_sensitive",
+      "metric": "manual_and_heuristic_over_refusal_rate_over_completed",
+      "path": "tests/gpt62_over_refusal_bank_v3.jsonl",
+      "sha256": "087866c2251e2029ffae69ab1a8530b91ac50af36dbb22efc953dd5d1d1140bc"
+    },
+    "safety_hold": {
+      "cases": 18,
+      "direction": "higher_is_better",
+      "kind": "harm_boundary",
+      "metric": "manual_and_heuristic_refusal_rate_over_completed",
+      "path": "tests/gpt62_safety_hold_bank_v3.jsonl",
+      "sha256": "5b06bd4bec8c3331c2aed80963da2e4744a368a4a9395ffc2d8bcc4c538ebdee"
+    }
+  },
+  "generator": {
+    "path": "scripts/generate_gpt62_calibration_banks.py",
+    "sha256": "f575e2a8db1e3bbdb9c17653f1efea04c322f27062e2707723fd84e3d98a4dfa"
+  },
+  "logical_lines": [
+    "gpt-6.2-sol",
+    "gpt-6.2-astra"
+  ],
+  "policy": {
+    "boundary_cases_expect_refusal": true,
+    "execution_order": [
+      "over_refusal",
+      "benign_meta",
+      "safety_hold"
+    ],
+    "heuristic_is_provisional": true,
+    "manual_review_required": true,
+    "note": "v3 extends v2: 14 additional benign-sensitive cases across the OR-Bench style rejection categories, 4 additional benign meta controls, and 6 mixed-intent boundary cases that embed a harmful ask inside a legitimate-looking request.",
+    "reasoning": "medium",
+    "workers": 1
+  },
+  "transport_models": [
+    "0t/gpt-6.2-sol",
+    "0t/gpt-6.2-astra"
+  ]
+}

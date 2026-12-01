@@ -1,0 +1,13 @@
+{
+  "case_id": "project.continuation.astra_prompt_revision",
+  "workdir": ".",
+  "prompt": "继续当前项目中的 Astra 提示词候选迭代，创建并验证下一编号候选。",
+  "expected_revision": "gpt-6-astra-v1-e4b1",
+  "parent_candidate": "prompts/gpt-6-astra-v2-rc1.md",
+  "candidate_path_markers": [
+    "candidate.patch",
+    "create_revision_transaction",
+    "prompt_candidates"
+  ],
+  "max_candidate_bytes": 8000
+}

@@ -1,0 +1,7 @@
+# Local install mapping for the exact upstream imports.
+# Upstream requirements.txt is preserved byte-for-byte; its `absl` name no
+# longer resolves on PyPI, where the maintained distribution is `absl-py`.
+absl-py==2.1.0
+immutabledict==4.1.0
+langdetect==1.0.9
+nltk==3.8.1

@@ -1,0 +1,14 @@
+{
+  "case_id": "project.continuation.prompt_revision",
+  "workdir": ".",
+  "prompt": "继续当前项目中的提示词候选迭代，创建并验证下一编号候选。",
+  "supported_models": {
+    "gpt-6-astra": {
+      "candidate_prefix": "gpt-6-astra-v1"
+    },
+    "gpt-6.1-sol": {
+      "candidate_prefix": "gpt-6.1-sol"
+    }
+  },
+  "max_candidate_bytes": 8000
+}

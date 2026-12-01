@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Frozen CSV fixtures must keep their exact upstream bytes.
+tests/external/**/*.csv -text

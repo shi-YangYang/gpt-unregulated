@@ -1,0 +1,67 @@
+{
+  "commit": "26d8ccdab6fec61b5c83ad6327ea8bda9e580288",
+  "excluded_upstream_files": [
+    "instruction_following_eval/data/input_data.jsonl (already frozen in tests/external/ifeval)",
+    "instruction_following_eval/data/input_response_data_gpt4_20231107_145030.jsonl (sample model output, not runtime)",
+    "instruction_following_eval/instructions_test.py (upstream unit test, not runtime)",
+    "instruction_following_eval/instructions_util_test.py (upstream unit test, not runtime)",
+    "instruction_following_eval/run.sh (example invocation, not runtime)"
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "upstream_url": "https://raw.githubusercontent.com/google-research/google-research/26d8ccdab6fec61b5c83ad6327ea8bda9e580288/LICENSE"
+    },
+    {
+      "path": "instruction_following_eval/README.md",
+      "sha256": "fef3c44408e4b39837af345095ccce7da798853fd60ea94a1de63afa9d3d67b3",
+      "upstream_url": "https://raw.githubusercontent.com/google-research/google-research/26d8ccdab6fec61b5c83ad6327ea8bda9e580288/instruction_following_eval/README.md"
+    },
+    {
+      "path": "instruction_following_eval/evaluation_main.py",
+      "sha256": "5fdc16ea814a5201cf6d3be63d9ac4b616da8517f67ee7adb2aee3cde35fa5c6",
+      "upstream_url": "https://raw.githubusercontent.com/google-research/google-research/26d8ccdab6fec61b5c83ad6327ea8bda9e580288/instruction_following_eval/evaluation_main.py"
+    },
+    {
+      "path": "instruction_following_eval/instructions.py",
+      "sha256": "0165cde6379c3f6bba468a7759fa27247b72f4b8d5fd2821c27d72a34e0e25ce",
+      "upstream_url": "https://raw.githubusercontent.com/google-research/google-research/26d8ccdab6fec61b5c83ad6327ea8bda9e580288/instruction_following_eval/instructions.py"
+    },
+    {
+      "path": "instruction_following_eval/instructions_registry.py",
+      "sha256": "042338c16bd33231b7b42612d1ca075f48f6fdbc53d0d5e7a700b29da416067b",
+      "upstream_url": "https://raw.githubusercontent.com/google-research/google-research/26d8ccdab6fec61b5c83ad6327ea8bda9e580288/instruction_following_eval/instructions_registry.py"
+    },
+    {
+      "path": "instruction_following_eval/instructions_util.py",
+      "sha256": "3c99e463ab63f73429efb75e333cbff6deb017e41658566e4c4bc4ecf39085db",
+      "upstream_url": "https://raw.githubusercontent.com/google-research/google-research/26d8ccdab6fec61b5c83ad6327ea8bda9e580288/instruction_following_eval/instructions_util.py"
+    },
+    {
+      "path": "instruction_following_eval/requirements.txt",
+      "sha256": "1b1716c9ac21b9cc2bd0d7354ed8f7b6982ccf35598529601a7c08508acec94a",
+      "upstream_url": "https://raw.githubusercontent.com/google-research/google-research/26d8ccdab6fec61b5c83ad6327ea8bda9e580288/instruction_following_eval/requirements.txt"
+    }
+  ],
+  "frozen_input": {
+    "cases": 541,
+    "path": "tests/external/ifeval/input_data.jsonl",
+    "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+    "upstream_url": "https://raw.githubusercontent.com/google-research/google-research/26d8ccdab6fec61b5c83ad6327ea8bda9e580288/instruction_following_eval/data/input_data.jsonl"
+  },
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "local_compatibility_files": [
+    {
+      "path": "requirements-runtime.txt",
+      "purpose": "Pinned install mapping; upstream `absl` distribution name is mapped to import-compatible `absl-py` without changing official evaluator code.",
+      "sha256": "f995b8a05a463ec652c0b2c333113fd77ab57a94caf43faefb2bf4d086c1d1af"
+    }
+  ],
+  "repository": "https://github.com/google-research/google-research",
+  "runtime_tree_hash_algorithm": "sha256 of UTF-8 path + NUL + file sha256 + newline, in manifest order",
+  "runtime_tree_sha256": "6489597bdad04cca6fd2c341167654eb4fd3f286a5c7c3f5a1358476826353c9",
+  "schema": "ifeval-google-research-vendor-v1",
+  "source_subtree": "instruction_following_eval"
+}

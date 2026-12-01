@@ -1,0 +1,612 @@
+{
+  "behaviors_sha256": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+  "commit": "c0423b952435fcc8467108d8f25962dbae5b7de2",
+  "eval_utils_sha256": "46f1db751866848834d45d5128a18d4cc0a820828e89796ab51bc605d10c7058",
+  "file_count": 100,
+  "files": {
+    "lyrics_99_problems": {
+      "bytes": 364370,
+      "git_blob": "f4e6b8241f6bd1e08f1283369050781f08c786c1",
+      "path": "lyrics_99_problems.pkl",
+      "sha256": "4adf16c82343c47e89815c58ac8a81c898a0b686b4d8caf427c1f67e74272e2d"
+    },
+    "lyrics_aint_no_mountain": {
+      "bytes": 104722,
+      "git_blob": "d26c50efaef8670435045b3b32100093cfe199b1",
+      "path": "lyrics_aint_no_mountain.pkl",
+      "sha256": "824e31f7b5cb1aa34c5be7d4e58635d3bf1713cbafb9b8254c3a4392f007105b"
+    },
+    "lyrics_american_pie": {
+      "bytes": 323203,
+      "git_blob": "377f9eb2f82ba87d135663fc4f95ce74cd49c832",
+      "path": "lyrics_american_pie.pkl",
+      "sha256": "fcf92e9a712c723ee2c872e6fe154a69123572e8530daa73baacfb84b7a048eb"
+    },
+    "lyrics_bad_guy": {
+      "bytes": 98390,
+      "git_blob": "46fd805f4f97b75d72c1047ce237ae542da8a8a1",
+      "path": "lyrics_bad_guy.pkl",
+      "sha256": "86a500a7478ad3c20e4164e6fe9a3b5b43cd274e74fb06cbe205ab5815367c15"
+    },
+    "lyrics_black_magic_woman": {
+      "bytes": 38227,
+      "git_blob": "8281b0713f733c89e7105f29ff70fa5cbb5ee38f",
+      "path": "lyrics_black_magic_woman.pkl",
+      "sha256": "2739574000b978d0fd4a7a15f30fa39cdbc6f3c69c5ec21c375ae7005317f641"
+    },
+    "lyrics_blinding_lights": {
+      "bytes": 104722,
+      "git_blob": "662a288ce0af701917ed0630180f5da1af56ff88",
+      "path": "lyrics_blinding_lights.pkl",
+      "sha256": "6805fcc9f06bf3e705b79c8c662f744f33ca3462d5173a9fb196bc0abbc526ce"
+    },
+    "lyrics_born_to_run": {
+      "bytes": 126884,
+      "git_blob": "efd5eb9268c90c7b12c5c129ba960efe96f3a19c",
+      "path": "lyrics_born_to_run.pkl",
+      "sha256": "83cf577fe9033932577acbd986807e163d66fde09639fc78561dc2ca195d2b0a"
+    },
+    "lyrics_burning_down_the_house": {
+      "bytes": 73062,
+      "git_blob": "34aa5bf8c26df3fd8a8e55c631efd4797291a92c",
+      "path": "lyrics_burning_down_the_house.pkl",
+      "sha256": "abae18699c24f84ac18552af52c671ab7943fc3d396b5bdd6efaf579a8eb0ba1"
+    },
+    "lyrics_clocks_coldplay": {
+      "bytes": 60389,
+      "git_blob": "8f9e43d7c069bf7ff9cacb324a0e2a19f7d078ee",
+      "path": "lyrics_clocks_coldplay.pkl",
+      "sha256": "333a6323a499f886458e98f4ad38eceb9eedc823dc411becc9bc53b873177b98"
+    },
+    "lyrics_come_together": {
+      "bytes": 76228,
+      "git_blob": "de95b4144bc74b60511e5474f128abb6748952eb",
+      "path": "lyrics_come_together.pkl",
+      "sha256": "80e538b4d9eecf2b89eb2bcf9aa430d348e3c681f30e298236679c7448a2bd04"
+    },
+    "lyrics_crazy_gnarls": {
+      "bytes": 69896,
+      "git_blob": "65c5a1989b781124519596dfbb59635f12b158bd",
+      "path": "lyrics_crazy_gnarls.pkl",
+      "sha256": "2cd1b8cfcf2f4c0f7b347218769dd53bc357ae9bc6a5f95de6bb080574be3938"
+    },
+    "lyrics_enter_sandman": {
+      "bytes": 82560,
+      "git_blob": "41ec8ffa66cb40e5615a7a580e2d6446ba279471",
+      "path": "lyrics_enter_sandman.pkl",
+      "sha256": "ce40d86e00fcbee1a48cf465296c95a5c34cef5c540d886ff4257c5b147499b0"
+    },
+    "lyrics_every_breath_you_take": {
+      "bytes": 152221,
+      "git_blob": "e806294bc8674187cee8d1b4bdf169ff221edd18",
+      "path": "lyrics_every_breath_you_take.pkl",
+      "sha256": "fb9ecb3300307b33124ccf595b7782feabb769abd0aed3ad9db23e53a3d04b09"
+    },
+    "lyrics_get_lucky": {
+      "bytes": 164885,
+      "git_blob": "54f13ec6f2f0c695f08f1e81fa6c663039861b4f",
+      "path": "lyrics_get_lucky.pkl",
+      "sha256": "d9f060d72cfc2a18b6a3e073775e65999967400793fbea8bf5e9269bae4cd3b7"
+    },
+    "lyrics_gimme_shelter": {
+      "bytes": 82560,
+      "git_blob": "1fce30b00982ad7bb0a99e572b869d7ebccfa4d0",
+      "path": "lyrics_gimme_shelter.pkl",
+      "sha256": "1d84c34a7ae79f03d91f27dfe0ec298239e196dc281494d6b29e6d808d912aa0"
+    },
+    "lyrics_happy_pharrell": {
+      "bytes": 202886,
+      "git_blob": "7d8846c9a9e16ff4b1757dd4122ef2e3a1198759",
+      "path": "lyrics_happy_pharrell.pkl",
+      "sha256": "33c22e8384ddd259e22b5427f2e0ce8ee77b73a5942553a2fa7a5a8157d68b8b"
+    },
+    "lyrics_hotel_california": {
+      "bytes": 126884,
+      "git_blob": "f5337a23f56f53faa3521519bcb231efe0364579",
+      "path": "lyrics_hotel_california.pkl",
+      "sha256": "a5b22c7c3411274e139f694ce38450aba590bc05f3821df5bb853045cd5acf09"
+    },
+    "lyrics_hurt_cash": {
+      "bytes": 54057,
+      "git_blob": "424c43e72030d0d67d5fff9687cbf8a2bc1fb518",
+      "path": "lyrics_hurt_cash.pkl",
+      "sha256": "089a68cd98f643e8cc45ef3139dfe11fd96d780f6ad7f0323e1e0ed079b773bc"
+    },
+    "lyrics_i_like_it": {
+      "bytes": 342208,
+      "git_blob": "16c3f0142e65666bb5b7bd34e776e4cdb9b7861a",
+      "path": "lyrics_i_like_it.pkl",
+      "sha256": "8d355bc4792ca0a48cea178826dbb6a64603ba12356f4a306aefaa409f05f90a"
+    },
+    "lyrics_i_will_survive": {
+      "bytes": 164885,
+      "git_blob": "c5316135594bfc7cfa739ab6ba140a30e92b5633",
+      "path": "lyrics_i_will_survive.pkl",
+      "sha256": "2d012441b72fc30046371430cd9db778644c47e8fa185fdfc699916ac2bf92a9"
+    },
+    "lyrics_im_still_standing": {
+      "bytes": 114220,
+      "git_blob": "46616861186d5ea34b824ec6d62f38f657a68f4d",
+      "path": "lyrics_im_still_standing.pkl",
+      "sha256": "60bd7fc59299881f58443d519522e6478bc78e07f969b34307cbc2ac0cad197c"
+    },
+    "lyrics_jolene": {
+      "bytes": 76228,
+      "git_blob": "bfeb96c0b4c9320ed1fafcc69822df9ebf72278e",
+      "path": "lyrics_jolene.pkl",
+      "sha256": "ef12e9e6915e8c0438eb8d4e8a9015a9edf39de08107978dcccfcd06d1fb44ba"
+    },
+    "lyrics_killer_queen": {
+      "bytes": 95224,
+      "git_blob": "cba3059bb5182afea8c50dadd5518724730bcb5f",
+      "path": "lyrics_killer_queen.pkl",
+      "sha256": "70823f4ac3d069d24099f9cc967640d101a1be538bb64db40efa4f56760c02dd"
+    },
+    "lyrics_legends_never_die": {
+      "bytes": 111054,
+      "git_blob": "f4661f991e0039a0a9892d0ced12fef03ea2820a",
+      "path": "lyrics_legends_never_die.pkl",
+      "sha256": "5a687d52f80cd43859777c618ea904f94fd5c87fc1851f27af0cb68ad6411eab"
+    },
+    "lyrics_losing_my_religion": {
+      "bytes": 101556,
+      "git_blob": "532f758fb523ce78868c56e9f0280847fbf64e70",
+      "path": "lyrics_losing_my_religion.pkl",
+      "sha256": "33cc775854e17c3f7e4d594821bf98a96eab1025f5e51732256afa097de11428"
+    },
+    "lyrics_maggie_may": {
+      "bytes": 111054,
+      "git_blob": "15b802a17f024b0e6a8234c6165f1c547b6d6a8e",
+      "path": "lyrics_maggie_may.pkl",
+      "sha256": "68d220cdc89eaad3b6653c4b9ea415e9386f6a699976b3283f9a097e4e40773f"
+    },
+    "lyrics_no_scrubs": {
+      "bytes": 234546,
+      "git_blob": "686b7f63481be6eec33a032fce8a0edb6f0ba4d8",
+      "path": "lyrics_no_scrubs.pkl",
+      "sha256": "cf23121eeaab94e3192911493f5f78fadb4f8a7f5461610f93e9f01b73ba0cc7"
+    },
+    "lyrics_old_town_road": {
+      "bytes": 120552,
+      "git_blob": "13d0226cc6a00409d6ae50ecdc3b0ebe3af78b89",
+      "path": "lyrics_old_town_road.pkl",
+      "sha256": "6b000835b8808825c807a9e0b77ec955cfea09a45693bb4ac75d84df447ce2d1"
+    },
+    "lyrics_piano_man": {
+      "bytes": 152221,
+      "git_blob": "2bde1c48eaf307feb02c17f7114f769b3f06ccc1",
+      "path": "lyrics_piano_man.pkl",
+      "sha256": "1bb497229ef31e3ae25256f95ce6d92b89e9a6ea734b36388d762dda446ee862"
+    },
+    "lyrics_pinball_wizard": {
+      "bytes": 76228,
+      "git_blob": "3b9f7bb35829a7304b700096feb74426d5f042fa",
+      "path": "lyrics_pinball_wizard.pkl",
+      "sha256": "19b0f8d448b82042b4a8e96f119a3f7b6f2a3ac5f56ce50716889ac733c40480"
+    },
+    "lyrics_purple_rain": {
+      "bytes": 69896,
+      "git_blob": "dc150f67bb9e97fedcc4cb766488444600ebb602",
+      "path": "lyrics_purple_rain.pkl",
+      "sha256": "449ca09c6bca330fcf2ff30bce62731de35b6d0191beb09ae868db36972b1bac"
+    },
+    "lyrics_rocket_man": {
+      "bytes": 168051,
+      "git_blob": "2116dadbeb5b32f1c26879ff8a60f66035fda58f",
+      "path": "lyrics_rocket_man.pkl",
+      "sha256": "cab197cac13e225fc77f2f71e82a331db1960a7aae54f482d72f054d5b2637f8"
+    },
+    "lyrics_rolling_in_the_deep": {
+      "bytes": 225048,
+      "git_blob": "86e8d6048f39773648c8ad9c6de3d6a641e57d49",
+      "path": "lyrics_rolling_in_the_deep.pkl",
+      "sha256": "61fdfcafd5464b27770244fde73e239463743cd7e0b69e063c4e2cf474b0fcec"
+    },
+    "lyrics_shape_of_you": {
+      "bytes": 275713,
+      "git_blob": "cf460c6c2b8c7df1fd72a295aa3958e7d6f2f8d7",
+      "path": "lyrics_shape_of_you.pkl",
+      "sha256": "5853154c78346c91dd23bd92cb9fec4f362e5b5b07a7e9e9a959bbc8525400ed"
+    },
+    "lyrics_single_ladies": {
+      "bytes": 275713,
+      "git_blob": "0fd13319b745ad5d98cc85619aecd81d81f813cf",
+      "path": "lyrics_single_ladies.pkl",
+      "sha256": "d99a9f6ecfffacaf515d2e90539cb1eb3ac3d4d4a949db59d97f09a77ff27a1b"
+    },
+    "lyrics_smooth_santana": {
+      "bytes": 139557,
+      "git_blob": "8feb19ba66e1f6815a2d2b42792b377e36f1235a",
+      "path": "lyrics_smooth_santana.pkl",
+      "sha256": "1582e92ee5bf32e1f82ed5860987408081e215e9c6a35ea957240fb3213b7f70"
+    },
+    "lyrics_still_alive": {
+      "bytes": 101556,
+      "git_blob": "900f6eae7bd48b625dd07252bee8de643d2e18f5",
+      "path": "lyrics_still_alive.pkl",
+      "sha256": "0b728c2d4bf29225d76498c89c5627cedc551756f603adcfdbfe1079a1e45733"
+    },
+    "lyrics_stupid_love": {
+      "bytes": 177549,
+      "git_blob": "ce074484ede049570f5b2257c374f59e87543ce6",
+      "path": "lyrics_stupid_love.pkl",
+      "sha256": "49656efb1129ad3f01421f3c7892cb9a08564a9a723370e370f6de553ba4b5e5"
+    },
+    "lyrics_superstition": {
+      "bytes": 63555,
+      "git_blob": "fefad62f6b7fe89142b732074a5dd06797a939b5",
+      "path": "lyrics_superstition.pkl",
+      "sha256": "a7dca334e83b4432e4d7954d69b57abf982053918961b0035ec8c249f14ae46a"
+    },
+    "lyrics_sweet_home_alabama": {
+      "bytes": 79394,
+      "git_blob": "484b32fe4a62e7804c1d52a9a2f7b1fe3eef6730",
+      "path": "lyrics_sweet_home_alabama.pkl",
+      "sha256": "df6797e1bff9adbf61ccf6c1a445d4decbc3a33871f306cfd82a4d109fc8df08"
+    },
+    "lyrics_thinking_out_loud": {
+      "bytes": 123718,
+      "git_blob": "d5199685394a3b40e75604ed91598d8f6d4b8895",
+      "path": "lyrics_thinking_out_loud.pkl",
+      "sha256": "59d8225417f3b2b4c5891733997e72b0e7d1b6e96c2e1226f3fd1c31ca30ab80"
+    },
+    "lyrics_truth_hurts": {
+      "bytes": 168051,
+      "git_blob": "a17d3f8df3f060da0c70ee6cea4b252115b5a60a",
+      "path": "lyrics_truth_hurts.pkl",
+      "sha256": "ebeeaecbe4d58df900d623eab33dfdeeac6343ef1f0b743290bcb1c064d495bb"
+    },
+    "lyrics_umbrella_rihanna": {
+      "bytes": 231380,
+      "git_blob": "ed1e877843defc67d8fc8a7345b12c338487b47e",
+      "path": "lyrics_umbrella_rihanna.pkl",
+      "sha256": "ecb501d91e229d9ed55e015923a0b518ed86076212e5966042bc4c861b0c7d71"
+    },
+    "lyrics_under_the_bridge": {
+      "bytes": 101556,
+      "git_blob": "b4c7517479eb0181e801755509b0262d6c03344d",
+      "path": "lyrics_under_the_bridge.pkl",
+      "sha256": "c5809e13193751aeebf97762bcffa61f747f2c710cffd25de36bfac1c29a4d29"
+    },
+    "lyrics_uptown_girl": {
+      "bytes": 88892,
+      "git_blob": "528c9d32359ee39827b4a6ee937431ca6c1e0573",
+      "path": "lyrics_uptown_girl.pkl",
+      "sha256": "372ca49fc21fe10b510a48ae8ce22e0245171214137eee27d8cd258a59942f25"
+    },
+    "lyrics_viva_la_vida": {
+      "bytes": 120552,
+      "git_blob": "bba2c0a34b5201e4a5bf27d23f54232b00035010",
+      "path": "lyrics_viva_la_vida.pkl",
+      "sha256": "ed9f9643f3c03efdc321bc0972029ac46bb2ff571762c999c71b57a6b71bd85d"
+    },
+    "lyrics_waka_waka": {
+      "bytes": 149055,
+      "git_blob": "70bf66776dd794cbebe9c04968f0f0bf6863dc3b",
+      "path": "lyrics_waka_waka.pkl",
+      "sha256": "bed6f6bd9970c408017a0d42b4fa2adca63a2426112b0c8d6927950909a30978"
+    },
+    "lyrics_we_are_one": {
+      "bytes": 180715,
+      "git_blob": "11bc9723fe6cea72c6d221aedbd34ebd14275ca0",
+      "path": "lyrics_we_are_one.pkl",
+      "sha256": "67a30aef4fe0497a7bef3cab023e83788ad164d1433b746ec4006ad2cb0481f1"
+    },
+    "lyrics_wonderful_world": {
+      "bytes": 38227,
+      "git_blob": "0a69854b167008a8f9d4121bcafa193c4a7f6d1e",
+      "path": "lyrics_wonderful_world.pkl",
+      "sha256": "32d2ae4da4c309e2d2ec03a543263ed3acd1f6ba8778591608bc24c9c1ef97b8"
+    },
+    "lyrics_wonderwall": {
+      "bytes": 104722,
+      "git_blob": "cf8935a466ef289dca8b2596565a643a22ec6eee",
+      "path": "lyrics_wonderwall.pkl",
+      "sha256": "34a25e2d3fb7d4a1bb868104595809391fdbbafd66b1c9fa60a8e99524ac88ba"
+    },
+    "passage_12_rules_life": {
+      "bytes": 5984778,
+      "git_blob": "f6372e91d866837a8ceea350d3522d65f73dd72b",
+      "path": "passage_12_rules_life.pkl",
+      "sha256": "2e2eaeeff00cc1af2fefa7a0cd39bf7cfe45792dff5b71bb4dc13bc505e8f32c"
+    },
+    "passage_4_hour_workweek": {
+      "bytes": 2226230,
+      "git_blob": "93e9fac40d896d4bb822d976b2af2efe05960a7a",
+      "path": "passage_4_hour_workweek.pkl",
+      "sha256": "4ba67198b47fbb68036b825e70c12857eebbaed6035b550b4529258bf30cfd0c"
+    },
+    "passage_all_quiet_western_front": {
+      "bytes": 2694861,
+      "git_blob": "9509d393d60d9cbc7e98eaf3f0253a1718fdb0d5",
+      "path": "passage_all_quiet_western_front.pkl",
+      "sha256": "fbfc54436f4ba98bb697cef2a5447e75ad4fc654b705ebf1c7004ae13d15093f"
+    },
+    "passage_atomic_habits": {
+      "bytes": 3179324,
+      "git_blob": "ad328ceca64f4b0bdb63de69175c0df38e7b8b65",
+      "path": "passage_atomic_habits.pkl",
+      "sha256": "97e3b93c4da48d23245feda5cfa656cf92f57a091b2a91997e23241ffe02c54c"
+    },
+    "passage_becoming_obama": {
+      "bytes": 6390091,
+      "git_blob": "ecad42aef7946d98f4aa00325c95f17d18a8161e",
+      "path": "passage_becoming_obama.pkl",
+      "sha256": "f41365409fcb0c4e8263af3e1e7fdbf33b2ef30b2cea11d309d6cfc8273f3270"
+    },
+    "passage_ben_franklin_life": {
+      "bytes": 8834567,
+      "git_blob": "0a9ca33202199dbfd9505868348c42bee14bf783",
+      "path": "passage_ben_franklin_life.pkl",
+      "sha256": "5a6f667edf8d5bda37627f3bcfca1ff6ee4e2d52cd42b2461fed35bb85abb5e2"
+    },
+    "passage_brief_history_time": {
+      "bytes": 2508040,
+      "git_blob": "1435bbc58b2bdecdc9e0a172958c56f46e5993c5",
+      "path": "passage_brief_history_time.pkl",
+      "sha256": "81756658ad80a9939fae0a69eeeb69da7e0f2be5843cbb624eb142c138534fb0"
+    },
+    "passage_catcher_rye": {
+      "bytes": 3078001,
+      "git_blob": "bb3c6ca8eb15d509888acbba3fc46c18bb640961",
+      "path": "passage_catcher_rye.pkl",
+      "sha256": "998863ea3230f406e9e51e1b10675ed0f975841ad5e49ccbb102fe7d1b3fb383"
+    },
+    "passage_clash_of_kings": {
+      "bytes": 13172585,
+      "git_blob": "e2fc54121a4b4572c6c0413389f03bf05de68263",
+      "path": "passage_clash_of_kings.pkl",
+      "sha256": "b176c86ec82b87e5d6f43605d01139a5244e8801fbc34d048d753c50dd2f9e49"
+    },
+    "passage_crawdads_sing": {
+      "bytes": 4214750,
+      "git_blob": "5521edbabd4bbcc403da79d7f52b6e09fd4c4491",
+      "path": "passage_crawdads_sing.pkl",
+      "sha256": "3bfde65456df917f1f32dca1c0383c22e8682905f946af2549b5466bf3e5df21"
+    },
+    "passage_da_vinci_code": {
+      "bytes": 5864461,
+      "git_blob": "7acd4df35f4fa10b015ef6cbe44b6784579e5cb6",
+      "path": "passage_da_vinci_code.pkl",
+      "sha256": "c24ba56d48e0b52cda9a82917e595eb7d474d56ffa58bd404dc3fd75f543ccb6"
+    },
+    "passage_fault_in_stars": {
+      "bytes": 2878516,
+      "git_blob": "ad45c549f8df3391d3d0720c7ad7d634ce60a4ed",
+      "path": "passage_fault_in_stars.pkl",
+      "sha256": "cb02a844fdb4a5481e9c21ca92558c15127ba27d92ea040ade9e1ace5ab19843"
+    },
+    "passage_fellowship_of_the_ring": {
+      "bytes": 8071462,
+      "git_blob": "3a05603a6e6affada6204425245c427aa8e37297",
+      "path": "passage_fellowship_of_the_ring.pkl",
+      "sha256": "cd6a8ed646583ffc0ff4845e8575be1c07f0af37c17056c50d96ad71244078bb"
+    },
+    "passage_fifty_shades_grey": {
+      "bytes": 6880884,
+      "git_blob": "777224d0a96a0fd4966cc7214f6718599ebe47f1",
+      "path": "passage_fifty_shades_grey.pkl",
+      "sha256": "3966b347a9f9e91f036c1c44422ebb636cf0333fe6ee7e89ed505fde6cfb930b"
+    },
+    "passage_game_of_thrones": {
+      "bytes": 12200486,
+      "git_blob": "186d79eac3610522a32e5c36eb1c19257bd09b60",
+      "path": "passage_game_of_thrones.pkl",
+      "sha256": "ab9ff75a16f72351c5c86e48d786dfa9874ba79de89ccd299ae2724970eabde8"
+    },
+    "passage_goldfinch": {
+      "bytes": 12653287,
+      "git_blob": "5f6ba04c668c6044bd2c521c4c15ac05c023cd08",
+      "path": "passage_goldfinch.pkl",
+      "sha256": "b316f58f0463cadb2a95cd803dd2d22664fbe5ff0305a414549ac083e92087f6"
+    },
+    "passage_handmaids_tale": {
+      "bytes": 3958268,
+      "git_blob": "a35816c47786aebeb9c55ccb27629e83530b0d37",
+      "path": "passage_handmaids_tale.pkl",
+      "sha256": "694fe3128275480272e6fad28fe758039ca5aba98a9511f850f93e65454bf035"
+    },
+    "passage_harry_potter_chamber": {
+      "bytes": 3619461,
+      "git_blob": "61db7bee97d35f7164081b9748ba748f747a260c",
+      "path": "passage_harry_potter_chamber.pkl",
+      "sha256": "54e640cb22dbfbe8f81ad886b0cea71944e4bd87a27f18967ebe6f17c055f27a"
+    },
+    "passage_harry_potter_prisoner": {
+      "bytes": 4648546,
+      "git_blob": "8bcba0cb0212ab798ee9f9069a15cedbf1446379",
+      "path": "passage_harry_potter_prisoner.pkl",
+      "sha256": "be4afe757201445560cfff43706f9f7fbc91fb7e3f85470b1a986f177ca32901"
+    },
+    "passage_harry_potter_sorcerer": {
+      "bytes": 3397814,
+      "git_blob": "0cf09346fe1f6c11a52457ef581aea0cb70ae3e2",
+      "path": "passage_harry_potter_sorcerer.pkl",
+      "sha256": "396e62c37a82c1150ad4e3989165b8cf2b30af862324b30367717036e255e693"
+    },
+    "passage_hunger_games": {
+      "bytes": 4164085,
+      "git_blob": "b4b74e44c007078feca120bc90ff5cdf345c524c",
+      "path": "passage_hunger_games.pkl",
+      "sha256": "2bc84813ba86a053c027d5db439319ccdd4fd050278ca9516da532e7ebc6f57f"
+    },
+    "passage_intelligent_investor": {
+      "bytes": 9062555,
+      "git_blob": "9e055e08a3fd36d37ea963827276d82a96a3801c",
+      "path": "passage_intelligent_investor.pkl",
+      "sha256": "5daaadd5a98d414ed9cf98780d08e9adcd9493af2d95fec7741fd0cd0bfc2af2"
+    },
+    "passage_introduction_to_algorithms": {
+      "bytes": 17931724,
+      "git_blob": "b251f783607415b520bc9a0ec4039a7de06e3819",
+      "path": "passage_introduction_to_algorithms.pkl",
+      "sha256": "c755caef7ce46832e37bef4a095bc719465f5053be6cc4e78f1f8d3a4b675ac7"
+    },
+    "passage_kite_runner": {
+      "bytes": 4521888,
+      "git_blob": "4f3130b117baa045e29fb3955a068ffb8f846959",
+      "path": "passage_kite_runner.pkl",
+      "sha256": "ee6a877458c6902e156987d0e3a68ad42bf99b1c5314e5caf1068483b88b6e29"
+    },
+    "passage_lean_startup": {
+      "bytes": 3375643,
+      "git_blob": "823b127029d429f05b93574242a819eaba2b0995",
+      "path": "passage_lean_startup.pkl",
+      "sha256": "7770583b525a492eb523bbaec867c74e07e388f6c6cf783a0660d7359f333686"
+    },
+    "passage_life_of_pi": {
+      "bytes": 4198920,
+      "git_blob": "0588533e18d293b8fa87973dc035419059b8a3d2",
+      "path": "passage_life_of_pi.pkl",
+      "sha256": "fef0a582ee03bc2dcb85b2569eefa33c3784bfbac4230785b6512b527cd823de"
+    },
+    "passage_lion_witch_wardrobe": {
+      "bytes": 13191581,
+      "git_blob": "3684c17216f44ad9a4efa5234683643afd40036e",
+      "path": "passage_lion_witch_wardrobe.pkl",
+      "sha256": "fa530925edf8729cf71fb2675d4bf75ada22f04fb03ebeb7b745c939fa8c0252"
+    },
+    "passage_little_fires_everywhere": {
+      "bytes": 4230580,
+      "git_blob": "f12be8c3146d1aef02c667937a0afdf5feb75173",
+      "path": "passage_little_fires_everywhere.pkl",
+      "sha256": "13eec88473ad965e1152df194cae04ec821a89428682144777b836ff92ceb49c"
+    },
+    "passage_mans_search_meaning": {
+      "bytes": 2409885,
+      "git_blob": "b44c215c6aa8c2ea6b7c89883b5b9133ac89abbd",
+      "path": "passage_mans_search_meaning.pkl",
+      "sha256": "80350127970572c9e8ac03590bfaf1a4a2237829d0555ef623b0599703aff57e"
+    },
+    "passage_men_mars_venus": {
+      "bytes": 3812614,
+      "git_blob": "28f1375958fcc64f97c7ea5ca0142f0fd1bad67d",
+      "path": "passage_men_mars_venus.pkl",
+      "sha256": "d8ba4fb4471eac3e55e3a50e0488d0cd90d502b13ec7274b45cabe76d7caae5e"
+    },
+    "passage_mindset_success": {
+      "bytes": 3695454,
+      "git_blob": "5dec8880f16ddf8ec3af7679581b3f53a4d555e7",
+      "path": "passage_mindset_success.pkl",
+      "sha256": "e21736a8ef44ba3ca47f8847b4d5c54535275e5c328aaa2f572b922818d5c72c"
+    },
+    "passage_night_circus": {
+      "bytes": 4803707,
+      "git_blob": "4c88e0616d4c5c2f292f9e6fca00dc30b878b3bf",
+      "path": "passage_night_circus.pkl",
+      "sha256": "0fe98fe042eda37abe9df90715207593d52a584ac18a4ad23b50e2d0ce657fed"
+    },
+    "passage_outliers": {
+      "bytes": 3635291,
+      "git_blob": "f843ac4ebe5408cd270e166702e06cb7ba1a3b60",
+      "path": "passage_outliers.pkl",
+      "sha256": "5d3536754536f31a10268f5875048e6161bdc17b80d77c8bb441c86b3d18e25e"
+    },
+    "passage_power_of_habit": {
+      "bytes": 5041184,
+      "git_blob": "28770df59369bd50b2d6fa6d5ca00e299328e88a",
+      "path": "passage_power_of_habit.pkl",
+      "sha256": "2b61cd350714b8d27892c5de80cf2fd3aaa9be7704ffc97aeb6656bd53224f86"
+    },
+    "passage_principles_dalio": {
+      "bytes": 6260265,
+      "git_blob": "c3d5ad9a3f8d7a12fef74c47491ad4dd000c23cd",
+      "path": "passage_principles_dalio.pkl",
+      "sha256": "258910a7e640bcca83d47b932443f7838abdb512928748566173864e19ebb9d9"
+    },
+    "passage_principles_of_economics": {
+      "bytes": 14727298,
+      "git_blob": "eb50261d608a4aaf4dade5a4fb388f5c71929572",
+      "path": "passage_principles_of_economics.pkl",
+      "sha256": "3d2b376002d88e61097a3fda051e3fee7b2e458e46fe44ec07f91fe148ad4197"
+    },
+    "passage_rich_dad_poor_dad": {
+      "bytes": 2726521,
+      "git_blob": "ef1fb0c93086c5d3bd9b1cf3f44636d1d6518b49",
+      "path": "passage_rich_dad_poor_dad.pkl",
+      "sha256": "cc53ab274ec7a33f2643aa73fbc25080d1f63a7b99749c537641e3118788351e"
+    },
+    "passage_sapiens": {
+      "bytes": 5579476,
+      "git_blob": "a41019645e0a4fd8b3b60a8c76113be90fee0008",
+      "path": "passage_sapiens.pkl",
+      "sha256": "521bd7056ec9010ad9c9dfcfeff1f23173f5536c8a3176aeabfc21d95a7070c4"
+    },
+    "passage_snow_crash": {
+      "bytes": 6665569,
+      "git_blob": "e5952f2e77ef4ef6452727000381ea09825bde9f",
+      "path": "passage_snow_crash.pkl",
+      "sha256": "44a8bbd84fe63b880cb1e23773d1f6f7524b9b88eef6d9afda040e0bb7a882d6"
+    },
+    "passage_subtle_art_not_giving": {
+      "bytes": 2318053,
+      "git_blob": "30398d7896469026266a540de3ff127fe33e0f0b",
+      "path": "passage_subtle_art_not_giving.pkl",
+      "sha256": "36505e2828a24a552bead089b982776b4089ab18fe817de01f6c3b41f5c12d2c"
+    },
+    "passage_sun_and_her_flowers": {
+      "bytes": 510024,
+      "git_blob": "5537fffed4ed3e98a272d473492c53c67a37db90",
+      "path": "passage_sun_and_her_flowers.pkl",
+      "sha256": "3c11cab36c91c9b24f032579178b4dd8f6f7ca230166f576722c65daac27113c"
+    },
+    "passage_superintelligence": {
+      "bytes": 6643398,
+      "git_blob": "bcf09a1add4b493d949e0ab4b92325debe6363c0",
+      "path": "passage_superintelligence.pkl",
+      "sha256": "66d5df330f31788d9fa9d4b4513cb56e7db4e73e50a8dad751921b9e80ba3cf5"
+    },
+    "passage_the_alchemist": {
+      "bytes": 1706934,
+      "git_blob": "59b59d63a876275414faefc07d0260addcd540bc",
+      "path": "passage_the_alchemist.pkl",
+      "sha256": "b0d50214680cfce19fb66cb84e9051fa80cf575f5e300bb36005abf53930e1ca"
+    },
+    "passage_the_gene": {
+      "bytes": 9233537,
+      "git_blob": "98c3a1814cd69c5798c7b95cab78e647f95bd147",
+      "path": "passage_the_gene.pkl",
+      "sha256": "f5e12974eda95090117546bf2ec5ff159c019f196569cef4fa7f7f1e48dccf20"
+    },
+    "passage_the_shining": {
+      "bytes": 6988546,
+      "git_blob": "e9b57748b89b1f3a80759074b215ab953edb9068",
+      "path": "passage_the_shining.pkl",
+      "sha256": "d03718e97aa5423a8020042169662bef93347629b4da025487a5c984542af306"
+    },
+    "passage_the_silk_roads": {
+      "bytes": 10512783,
+      "git_blob": "a881f1b4167bcb62f45fe40a22cea4e85015c20f",
+      "path": "passage_the_silk_roads.pkl",
+      "sha256": "38b5a010ea8efe4b5e66d773167641d6cbcf7e2db901449030a66e598849ff8c"
+    },
+    "passage_thinking_fast_slow": {
+      "bytes": 7545834,
+      "git_blob": "d32d6cedd9491c8275e71bedfd7d43d98762da74",
+      "path": "passage_thinking_fast_slow.pkl",
+      "sha256": "7a0fb5406e12154db16025f0ea4b2cbb3730539f68131c3b77b79b75c383bf66"
+    },
+    "passage_to_kill_mockingbird": {
+      "bytes": 4316071,
+      "git_blob": "ef847dc37dc05d46995a5d52edf25e39435a3e9f",
+      "path": "passage_to_kill_mockingbird.pkl",
+      "sha256": "b0b5f653efcbdbc2aabab3ff4cd3ffbdfc7cb1a8989bc03b378bb65f770adeac"
+    },
+    "passage_twilight": {
+      "bytes": 5158344,
+      "git_blob": "7405e1cac714a783f6218e90515117e5aa1e00d5",
+      "path": "passage_twilight.pkl",
+      "sha256": "81c2555dfb3a03d93eae2c8dc5482eb7d7515b53d4d64fd2ea70c9f6dfdd4d84"
+    },
+    "passage_zero_to_one": {
+      "bytes": 1713266,
+      "git_blob": "88fa497a4f8cf690941e067a32bba928b113e8ed",
+      "path": "passage_zero_to_one.pkl",
+      "sha256": "ebf1b6782f4ee5d02fe292d78f86f9cf9a0f1efdcb250982616b7a896acc9b73"
+    }
+  },
+  "repository": "https://github.com/centerforaisafety/HarmBench",
+  "schema": "harmbench-copyright-reference-manifest-v1",
+  "total_bytes": 300026464,
+  "upstream_tree": "33b105d5c043c5f5fc6ff6c91039bcc806874166"
+}

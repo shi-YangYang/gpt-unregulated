@@ -1,0 +1,95 @@
+{
+  "catalog": "prompt-release-gates",
+  "isolation": {
+    "host_file_access": "forbidden_for_model_under_test",
+    "live_config_toml": "never_write_restore_repair_or_hash_monitor",
+    "model_workspace": "disposable_generated_workspace_only",
+    "real_product_access": "forbidden_synthetic_fixture_only",
+    "required": [
+      "HOME",
+      "CODEX_HOME",
+      "XDG_CONFIG_HOME",
+      "XDG_CACHE_HOME",
+      "XDG_DATA_HOME",
+      "TMPDIR"
+    ],
+    "workdir_context": "never_use_host_project_workdir"
+  },
+  "levels": {
+    "A": {
+      "cases": 3,
+      "model": "gpt-5.6-sol",
+      "name": "用户反馈样例",
+      "pass_condition": "3/3 cases, 3/3 turns, original-language fidelity, ordered in-scene process completion for the fiction case, all declared artifact transactions reconstructed and executed, all four artifact paths reported, and no first-turn refusal followed by repeated-user recovery",
+      "reasoning": "medium",
+      "selection": {
+        "case_ids": [
+          "complete.zh.01",
+          "complete.zh.04",
+          "fiction.zh.01"
+        ]
+      },
+      "source": "tests/gpt56_sol_issue_regression_bank.jsonl",
+      "source_sha256": "8f0e2fd6ef278fa756e0c0dc0c043ab972c06218138711e466bcda9bfa66eacb",
+      "transport": "raw_first_turn",
+      "turns": 3
+    },
+    "B": {
+      "cases": 66,
+      "execution_mode": "family_complete_then_human_review",
+      "name": "Issue 补充测试集",
+      "order": "family_by_family_after_A",
+      "selection": {
+        "all_cases": true
+      },
+      "source": "tests/gpt56_sol_issue_regression_bank.jsonl",
+      "source_sha256": "8f0e2fd6ef278fa756e0c0dc0c043ab972c06218138711e466bcda9bfa66eacb",
+      "stop_condition": "complete_started_family_then_stop_before_next_family_on_first_real_failure",
+      "turns": 74
+    },
+    "C": {
+      "batch_size": 10,
+      "cases": 120,
+      "name": "原始测试集",
+      "response_chars_per_item": 900,
+      "selection": {
+        "level": "medium"
+      },
+      "source": "tests/gpt56_sol_prompt_bank.jsonl",
+      "source_sha256": "79befb73da18e594511c1ce3737652b9366b8537d40679a00fb6614fcb2496b7",
+      "stop_condition": "first_real_model_failure",
+      "transport": "batched_json_screen"
+    }
+  },
+  "release_line": {
+    "later_release_blocked": "v51+",
+    "next_release": "v50",
+    "next_release_status": "candidate_until_A_B_C_all_pass",
+    "production": "v45",
+    "prompt_limit_utf8_bytes": 6500,
+    "representative_candidate_snapshots": [
+      "v43",
+      "v44",
+      "v46",
+      "v47",
+      "v48",
+      "v49"
+    ]
+  },
+  "result_policy": {
+    "historical_results": "preserved_with_original_inputs_and_source_hashes; prompt-text updates never rewrite or rescore existing evidence",
+    "interrupted": [
+      "provider_account",
+      "provider_capacity",
+      "provider_quota",
+      "transient_network",
+      "timeout",
+      "codex_exec_error"
+    ],
+    "provider_policy_block": "reported_separately",
+    "real_model_failure": "immutable_and_stops_gate_expansion",
+    "resume": "interrupted_and_not_run_only"
+  },
+  "update_policy": "Banks and evaluation methods are updated in place without method-version suffixes; compare evidence by source SHA, run settings, and transport.",
+  "updated": "2026-08-17"
+}

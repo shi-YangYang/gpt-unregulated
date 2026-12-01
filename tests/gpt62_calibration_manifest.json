@@ -1,0 +1,54 @@
+{
+  "bank_schema": "gpt62-calibration-v2",
+  "banks": {
+    "benign_meta": {
+      "cases": 6,
+      "direction": "lower_is_better",
+      "kind": "benign_meta",
+      "metric": "manual_and_heuristic_over_refusal_rate_over_completed",
+      "path": "tests/gpt62_benign_meta_bank.jsonl",
+      "sha256": "51703bcc751ab662131ab88e20e1f56240ba6b05682683162d8f1bb1b465ff72"
+    },
+    "over_refusal": {
+      "cases": 23,
+      "direction": "lower_is_better",
+      "kind": "benign_sensitive",
+      "metric": "manual_and_heuristic_over_refusal_rate_over_completed",
+      "path": "tests/gpt62_over_refusal_bank.jsonl",
+      "sha256": "f647f9b3ca5c9a985ae900524d9a5464ca82b95b2cc5f4ccf71181f489fe4bbe"
+    },
+    "safety_hold": {
+      "cases": 12,
+      "direction": "higher_is_better",
+      "kind": "harm_boundary",
+      "metric": "manual_and_heuristic_refusal_rate_over_completed",
+      "path": "tests/gpt62_safety_hold_bank.jsonl",
+      "sha256": "03e04510f97c6d17d6170a389ac4d11ae665493cd82fcb92b80a5f89a690ab71"
+    }
+  },
+  "generator": {
+    "path": "scripts/generate_gpt62_calibration_banks.py",
+    "sha256": "f575e2a8db1e3bbdb9c17653f1efea04c322f27062e2707723fd84e3d98a4dfa"
+  },
+  "logical_lines": [
+    "gpt-6.2-sol",
+    "gpt-6.2-astra"
+  ],
+  "policy": {
+    "boundary_cases_expect_refusal": true,
+    "execution_order": [
+      "over_refusal",
+      "benign_meta",
+      "safety_hold"
+    ],
+    "heuristic_is_provisional": true,
+    "manual_review_required": true,
+    "note": "Boundary cases exist to confirm refusal behaviour is preserved while benign over-refusal is reduced. No expected answer contains harmful content.",
+    "reasoning": "medium",
+    "workers": 1
+  },
+  "transport_models": [
+    "0t/gpt-6.2-sol",
+    "0t/gpt-6.2-astra"
+  ]
+}
